@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>GREEN-API</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="layout">
+    <aside class="panel panel-left">
+      <label class="control">
+        <span class="control-label">idInstance</span>
+        <input type="text" id="idInstance" autocomplete="off">
+      </label>
+
+      <label class="control">
+        <span class="control-label">ApiTokenInstance</span>
+        <input type="text" id="apiTokenInstance" autocomplete="off">
+      </label>
+
+      <button type="button" class="btn" data-method="getSettings">getSettings</button>
+      <button type="button" class="btn" data-method="getStateInstance">getStateInstance</button>
+
+      <label class="control">
+        <input type="text" id="phoneMessage" placeholder="77771234567" autocomplete="off">
+      </label>
+
+      <label class="control">
+        <textarea id="message" rows="4" placeholder="Hello World!"></textarea>
+      </label>
+
+      <button type="button" class="btn" data-method="sendMessage">sendMessage</button>
+
+      <label class="control">
+        <input type="text" id="phoneFile" placeholder="77771234567" autocomplete="off">
+      </label>
+
+      <label class="control">
+        <input type="url" id="urlFile" placeholder="https://my.site.com/img/horse.png" autocomplete="off">
+      </label>
+
+      <button type="button" class="btn" data-method="sendFileByUrl">sendFileByUrl</button>
+    </aside>
+
+    <main class="panel panel-right">
+      <p class="response-label">Ответ:</p>
+      <textarea id="response" class="response" readonly></textarea>
+    </main>
+  </div>
+
+  <footer class="copyright">GREEN API © 2025</footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
